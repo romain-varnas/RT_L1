@@ -356,6 +356,46 @@ main > section {
     min-height: 6.4em;
 }
 
+.grille-profil > article {
+    min-height: 28.5em;
+}
+
+.grille-profil > article:first-of-type {
+    width: 60%;
+}
+
+.grille-profil > article:nth-of-type(even) {
+    width: 36%;
+}
+
+.grille-profil > article > p:last-child {
+    margin-bottom: 0;
+}
+
+.grille-profil > article > ul {
+    list-style-type: none;
+    padding-left: 0;
+    margin-bottom: 0;
+}
+
+.grille-profil > article > ul > li {
+    padding: 8px 0;
+    margin-bottom: 0;
+    border-bottom: 1px solid #26354d;
+}
+
+.grille-profil > article > ul > li:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.grille-profil > article > ul > li > strong {
+    display: block;
+    font-size: 0.88em;
+    color: #94a3b8;
+    margin-bottom: 2px;
+}
+
 .carte-large {
     background-color: #1e293b;
     border: 1px solid #26354d;
@@ -459,10 +499,6 @@ main > section {
 }
 
 #techniques > article > ul:first-of-type {
-    min-height: 12em;
-}
-
-.grille-outils > article > ul:first-of-type {
     min-height: 10.4em;
 }
 
@@ -914,6 +950,15 @@ footer a:active {
         margin-right: 0;
     }
 
+    .grille-profil > article,
+    .grille-profil > article:first-of-type,
+    .grille-profil > article:nth-of-type(even) {
+        display: block;
+        width: 100%;
+        margin-right: 0;
+        min-height: 0;
+    }
+
     .cv-entete > aside {
         width: 28%;
     }
@@ -979,8 +1024,8 @@ footer a:active {
 
     .tuile-repere > .texte-secondaire,
     .grille-qualites > article > p,
+    .grille-profil > article,
     #techniques > article > ul:first-of-type,
-    .grille-outils > article > ul:first-of-type,
     #humaines > article {
         min-height: 0;
     }
